@@ -1,2 +1,2 @@
 # [[Home]]
-- [[Git&Githubの使い方]]
+- [[GitとGithubの使い方]]

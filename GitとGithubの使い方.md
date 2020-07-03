@@ -77,9 +77,9 @@ developにmergeするようにする．
 
 おつかれ！！！
 
-## previewをするとき
-### previewって？
-previewというのはpull requestというのを送ったときに開発者以外が行う動作確認作業
+## reviewをするとき
+### reviewって？
+reviewというのはpull requestというのを送ったときに開発者以外が行う動作確認作業
 
 ### gitのブランチを新しく作る
 `git checkout -b <適当なブランチ名(これはローカルなので好きにつけてください)`
@@ -91,5 +91,6 @@ previewというのはpull requestというのを送ったときに開発者以�
 ### 評価
 #### 大丈夫であれば
 aproveをしましょう．
+
 #### コードとしてなおしてほしい盤面があれば
-commentをしましょう
+commentをしましょう．

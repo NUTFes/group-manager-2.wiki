@@ -1,3 +1,7 @@
+0. 権限を与えてディレクトリ移動  
+`sudo chown -R <username> group-manager2`  
+`cd group-manager-2`
+
 1. dockerのbuild  
 `docker-compose build`
   

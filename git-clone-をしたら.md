@@ -1,14 +1,14 @@
-1. dockerのbuild
+1. dockerのbuild  
 `docker-compose build`
-
-2. いろいろ環境を整える
+  
+2. いろいろ環境を整える  
 `docker-compose run api rails db:create`  
 `docker-compose run api rails db:create`  
 `docker-compose run admin_api rails db:migrate`  
 `docker-compose run view npm install`  
 `docker-compose run admin_view npm install`  
-
-3. 確認
+    
+3. 確認  
 `docker-compose up`  
 以下にアクセスする．  
 `http://localhost`（ユーザー用API）  

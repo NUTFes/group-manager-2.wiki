@@ -2,16 +2,16 @@
 `docker-compose build`
 
 2. いろいろ環境を整える
-`docker-compose run api rails db:create`
-`docker-compose run api rails db:create`
-`docker-compose run admin_api rails db:migrate`
-`docker-compose run view npm install`
-`docker-compose run admin_view npm install`
+`docker-compose run api rails db:create`  
+`docker-compose run api rails db:create`  
+`docker-compose run admin_api rails db:migrate`  
+`docker-compose run view npm install`  
+`docker-compose run admin_view npm install`  
 
 3. 確認
-`docker-compose up`
-以下にアクセスする．
-`http://localhost`（ユーザー用API）
-`http://localhost:3000`（管理者用API）
-`http://localhost:8080`（ユーザー用フロント）
-`http://localhost:8081`（管理者ようフロント）
+`docker-compose up`  
+以下にアクセスする．  
+`http://localhost`（ユーザー用API）  
+`http://localhost:3000`（管理者用API）  
+`http://localhost:8080`（ユーザー用フロント）  
+`http://localhost:8081`（管理者用フロント）  

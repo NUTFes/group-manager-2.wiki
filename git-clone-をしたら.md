@@ -14,7 +14,8 @@
 `docker-compose run --rm admin_view npm install`  
     
 3. 確認  
-`docker-compose up`  
+`docker-compose up`    
+
 以下にアクセスする．  
 `http://localhost`（ユーザー用API）  
 `http://localhost:3000`（管理者用API）  

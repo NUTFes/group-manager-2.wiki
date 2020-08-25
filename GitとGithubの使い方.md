@@ -37,7 +37,8 @@
   - 開発ブランチ，issue{num}にissueの番号を入れる．
   
 ### コミットルール
-- コミットメッセージはissue{num}を載せる
+- コミットメッセージは#{num}(issue number)を載せる
+- コミットメッセージは行った開発を端的にわかりやすく書く（長すぎないように注意する）
 - コミットメッセージラベルを付ける
   - [add] file or directory の追加
   - [mod] file or directory の編集
@@ -45,9 +46,9 @@
   - [del] file or directory の削除
   - [otr] その他
 - EX  
-`git commit -m "[add] hogehoge.rb (issue#01)"`  
-`git commit -m "[fix] fugafuga.vue (issue#02)"`  
-`git commit -m "[mod] test.rb (issue#03)"`
+`git commit -m "[add] model group(#01)"`  
+`git commit -m "[fix] login page (#02)"`  
+`git commit -m "[mod] mypage (#03)"`
 
 ## よし，開発しようってなったとき
 1. まず，ブランチを最新の状態にする

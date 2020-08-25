@@ -70,21 +70,21 @@
 `git commit -m "[mod] {編集したfile} (#issue{num})"`
 
 6. Githubにpushしよう  
-`git push origin dev/issue{num}`  
+`git push origin dev/issue{num}`    
 
 6. pull requestを行おう  
-Githubにアクセスしてpull requestを行う．  
-developにmergeするようにする．
+Githubにアクセスしてpull requestを行う．    
+developにmergeするようにする．  
 
 おつかれ！！！
 
 ## reviewをするとき
 ### reviewって？
-reviewというのはpull requestというのを送ったときに開発者以外が行う動作確認作業
+reviewというのはpull requestというのを送ったときに開発者以外が行う動作確認作業  
 
 ### gitのブランチを新しく作る
-`git checkout -b <適当なブランチ名(これはローカルなので好きにつけてください)`
-`git pull origin <pull_requestされているブランチ名>`
+`git checkout -b <適当なブランチ名(これはローカルなので好きにつけてください)`  
+`git pull origin <pull_requestされているブランチ名>`  
 
 ### 動作確認  
 いろいろな動作を確認

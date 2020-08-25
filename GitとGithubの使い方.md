@@ -6,7 +6,7 @@
 
 ### ローカルからGithubに
 #### 編集ファイルをステージング
-- `git add <file_name of directory_name>`
+- `git add <file_name or directory_name>`
 
 #### ステージングしたファイルをコミット
 - `git commit -m "<commit message>"`

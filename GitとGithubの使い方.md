@@ -52,10 +52,8 @@
 
 ## よし，開発しようってなったとき
 1. まず，ブランチを最新の状態にする
-`git checkout master`  
-`git pull origin master`
-`git checkout develop`
-`git pull origin develop`
+`git checkout develop`  
+`git pull origin develop`  
 
 2. ブランチを切ろう  
 `git checkout -b "<dev/issue{num}>"`

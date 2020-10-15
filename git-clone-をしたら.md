@@ -9,7 +9,6 @@
 `docker-compose run --rm api rails db:create`  
 `docker-compose run --rm api rails db:migrate`  
 `docker-compose run --rm api rails db:seed_fu`  
-`docker-compose run --rm admin_api rails db:migrate`  
 `docker-compose run --rm view npm install`  
 `docker-compose run --rm admin_view npm install`  
     
@@ -18,6 +17,5 @@
 
 以下にアクセスする．  
 `http://localhost`（ユーザー用API）  
-`http://localhost:3000`（管理者用API）  
-`http://localhost:8080`（ユーザー用フロント）  
-`http://localhost:8081`（管理者用フロント）  
+`http://localhost:8080`（ユーザー用フロント）
+`http://localhost:8000`(管理者用フロント)   

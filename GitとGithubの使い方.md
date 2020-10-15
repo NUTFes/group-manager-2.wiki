@@ -65,7 +65,7 @@
 `git add <編集したfile>`
 
 5. メッセージを的確につけてコミットをしよう  
-`git commit -m "[mod] {編集したfile} (#issue{num})"`
+`git commit -m "[mod] {編集したfile} (#{issue_num})"`
 
 6. Githubにpushしよう  
 `git push origin dev/issue{num}`    

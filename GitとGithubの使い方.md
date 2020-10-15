@@ -50,8 +50,8 @@
 `git commit -m "[fix] login page (#02)"`  
 `git commit -m "[mod] mypage (#03)"`
 
-## よし，開発しようってなったとき
-1. まず，ブランチを最新の状態にする
+## よし，開発しようってなったとき  
+1. まず，ブランチを最新の状態にする  
 `git checkout develop`  
 `git pull origin develop`  
 

@@ -46,7 +46,7 @@
   - [del] file or directory の削除
   - [otr] その他
 - EX  
-`git commit -m "[add] model group(#01)"`  
+`git commit -m "[add] model group (#01)"`  
 `git commit -m "[fix] login page (#02)"`  
 `git commit -m "[mod] mypage (#03)"`
 

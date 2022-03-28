@@ -10,6 +10,7 @@
 `docker-compose run --rm api rails db:migrate`  
 `docker-compose run --rm api rails db:seed_fu`  
 `docker compose run --rm api rails db:seed_fu FIXTURE_PATH=db/fixtures/develop`
+
 `docker-compose run --rm view npm install`  
 `docker-compose run --rm admin_view npm install`  
     

@@ -21,3 +21,7 @@
 `http://localhost`（ユーザー用API）  
 `http://localhost:8080`（ユーザー用フロント）
 `http://localhost:8000`(管理者用フロント)   
+
+
+railsコンソールの確認コマンド
+docker compose run --rm api rails c

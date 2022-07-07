@@ -2,6 +2,9 @@
 `sudo chown -R <username> group-manager-2`  
 `cd group-manager-2`
 
+`webhook.env`ファイルがないというエラーが出るので
+ファイルを追加後、`source ./.webhook.env`
+
 1. dockerのbuild  
 `docker-compose build`
   

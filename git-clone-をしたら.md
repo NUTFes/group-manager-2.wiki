@@ -15,7 +15,9 @@
 `docker compose run --rm api rails db:seed_fu FIXTURE_PATH=db/fixtures/develop`
 
 `docker-compose run --rm view npm install`  
+
 `docker-compose run --rm admin_view npm install` 
+
 `docker-compose run --rm user_front npm install` 
     
 3. 確認  

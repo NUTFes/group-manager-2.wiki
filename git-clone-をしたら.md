@@ -2,7 +2,7 @@
 `sudo chown -R <username> group-manager-2`  
 `cd group-manager-2`
 
-`webhook.env`ファイルがないというエラーが出るので  `webhook.env` などでファイルを追加後、[NUTMEG-envfile リポジトリの webhook.env](https://github.com/NUTFes/envfiles/blob/main/group-manager-2/webhook.env)をコピーする。その後 `source ./webhook.env` を実行する。
+`webhook.env`ファイルがないというエラーが出るので  `webhook.env` などでファイルを追加後、[NUTMEG-envfile リポジトリの webhook.env](https://github.com/NUTFes/envfiles/blob/main/group-manager-2/webhook.env)をコピーする。
 
 1. dockerのbuild  
 `docker-compose build`

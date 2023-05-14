@@ -3,7 +3,7 @@
 `cd group-manager-2`
 
 `webhook.env`ファイルがないというエラーが出るので
-ファイルを追加後、`source ./.webhook.env`
+`touch webhook.env` などでファイルを追加後、`source ./webhook.env` を実行する
 
 1. dockerのbuild  
 `docker-compose build`

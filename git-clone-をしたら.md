@@ -15,14 +15,15 @@
 `docker compose run --rm api rails db:seed_fu FIXTURE_PATH=db/fixtures/develop`
 
 `docker-compose run --rm view npm install`  
-`docker-compose run --rm admin_view npm install`  
+`docker-compose run --rm admin_view npm install` 
+`docker-compose run --rm user_front npm install` 
     
 3. 確認  
 `docker-compose up`    
 
 以下にアクセスする．  
 `http://localhost`（ユーザー用API）  
-`http://localhost:8080`（ユーザー用フロント）
+`http://localhost:8002`（ユーザー用フロント）
 `http://localhost:8000`(管理者用フロント)   
 
 

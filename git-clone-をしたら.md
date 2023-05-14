@@ -2,7 +2,7 @@
 `sudo chown -R <username> group-manager-2`  
 `cd group-manager-2`
 
-`webhook.env`ファイルがないというエラーが出るので
+`webhook.env`ファイルがないというエラーが出るので  
 `touch webhook.env` などでファイルを追加後、`source ./webhook.env` を実行する
 
 1. dockerのbuild  
@@ -25,7 +25,7 @@
 
 以下にアクセスする．  
 `http://localhost`（ユーザー用API）  
-`http://localhost:8002`（ユーザー用フロント）
+`http://localhost:8002`（ユーザー用フロント）  
 `http://localhost:8000`(管理者用フロント)   
 
 

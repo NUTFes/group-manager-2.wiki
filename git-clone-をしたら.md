@@ -3,6 +3,7 @@
 `cd group-manager-2`
 
 `webhook.env`ファイルがないというエラーが出るので  
+NUTMEG-envfileディレクトリから中身追加する
 `touch webhook.env` などでファイルを追加後、`source ./webhook.env` を実行する
 
 1. dockerのbuild  

@@ -5,4 +5,6 @@
 - node_moduleを削除する
 - `docker compose run --rm user_front npm install`
 
+原因解決slack https://nut-m-e-g.slack.com/archives/C0158CX350Q/p1684231903330569
+
 これで解決するはず

@@ -8,3 +8,8 @@
 原因解決slack https://nut-m-e-g.slack.com/archives/C0158CX350Q/p1684231903330569
 
 これで解決するはず
+
+## 本番環境で以下の画面が発生する
+![image](https://github.com/NUTFes/group-manager-2/assets/50622120/55b0fddf-518d-4e46-89d6-2b84beb42d6f)
+解決方法
+- リロードすることもできないので、別ブラウザで開くしかない

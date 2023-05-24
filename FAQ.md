@@ -12,4 +12,7 @@
 ## 本番環境で以下の画面が発生する
 ![image](https://github.com/NUTFes/group-manager-2/assets/50622120/55b0fddf-518d-4e46-89d6-2b84beb42d6f)
 解決方法
-- リロードすることもできないので、シークレットウィンドウで開くことで開けるようになる
+- シークレットウィンドウで開く
+- 適当なパス（/hogehoge）とか入力する
+いずれかを選択することで開く
+[解決slack](https://nut-m-e-g.slack.com/archives/C0158CX350Q/p1684905703588139)

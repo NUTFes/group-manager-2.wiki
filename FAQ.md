@@ -16,3 +16,5 @@
 - 適当なパス（/hogehoge）とか入力する
 いずれかを選択することで開く
 [解決slack](https://nut-m-e-g.slack.com/archives/C0158CX350Q/p1684905703588139)
+
+![image](https://github.com/NUTFes/group-manager-2/assets/107479066/c120cb8e-8d6b-4a6e-ba26-75da613c59f0)

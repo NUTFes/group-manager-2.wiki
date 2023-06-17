@@ -21,3 +21,9 @@
 ![image](https://github.com/NUTFes/group-manager-2/assets/107479066/c120cb8e-8d6b-4a6e-ba26-75da613c59f0)
 - `docker compose down`
 - `docker compose up` で治る
+
+## 開発環境で以下の画面が発生する
+<img width="1680" alt="スクリーンショット 2023-06-17 22 05 31" src="https://github.com/NUTFes/group-manager-2/assets/107479066/c8af56ad-3b54-4699-8c50-0df96b39ed59">
+解決方法
+- apiも立ち上げる
+- `docker compose down -v` `make db` を打つ

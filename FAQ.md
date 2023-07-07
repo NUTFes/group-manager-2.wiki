@@ -27,3 +27,8 @@
 解決方法
 - apiも立ち上げる
 - `docker compose down -v` `make db` を打つ
+
+##  データベースにアクセスできない「Can't connect to MySQL server on 'db' (115)」がでる
+make dbと打ったら出た
+解決方法
+- 再度 make dbを入力する

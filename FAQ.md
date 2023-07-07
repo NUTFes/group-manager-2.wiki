@@ -30,5 +30,6 @@
 
 ##  データベースにアクセスできない「Can't connect to MySQL server on 'db' (115)」がでる
 make dbと打ったら出た
+
 解決方法
 - 再度 make dbを入力する
